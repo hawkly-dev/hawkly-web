@@ -1,0 +1,29 @@
+{
+  "name": "@hawkly-dev/web",
+  "version": "0.1.0",
+  "description": "Hawkly game analytics for web games (Phaser, three.js, plain canvas)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hawkly-dev/hawkly-web.git"
+  },
+  "homepage": "https://hawkly.dev",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./hawkly.min.js": "./dist/hawkly.min.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md"
+  ]
+}

@@ -1,0 +1,31 @@
+# Publishes the tagged version to npm as @hawkly-dev/web. No token: npm trusts this workflow of this repository
+# (trusted publishing), which only works on GitHub's own runners. This file comes from the monorepo.
+name: Publish to npm
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - name: Publish, unless this version is already on npm
+        run: |
+          package=$(node -p 'const p = require("./package.json"); `${p.name}@${p.version}`')
+          if [ -n "$(npm view "$package" version 2> /dev/null)" ]; then
+            echo "$package is already published."
+          else
+            npm publish --access public
+          fi
