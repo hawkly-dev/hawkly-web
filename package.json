@@ -1,13 +1,25 @@
 {
   "name": "@hawkly-dev/web",
-  "version": "0.1.0",
-  "description": "Hawkly game analytics for web games (Phaser, three.js, plain canvas)",
+  "version": "0.1.1",
+  "description": "Game analytics for browser games (Phaser, three.js, PixiJS, plain canvas): retention, progression, economy, performance and errors",
+  "keywords": [
+    "game-analytics",
+    "analytics",
+    "gamedev",
+    "html5-game",
+    "phaser",
+    "threejs",
+    "pixijs",
+    "retention",
+    "telemetry",
+    "hawkly"
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/hawkly-dev/hawkly-web.git"
   },
-  "homepage": "https://hawkly.dev",
+  "homepage": "https://hawkly.dev/docs/web/",
   "publishConfig": {
     "access": "public"
   },

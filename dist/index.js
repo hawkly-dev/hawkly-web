@@ -2714,7 +2714,7 @@ var FetchTransport = class {
 
 // src/version.ts
 var SDK_NAME = "web-js";
-var SDK_VERSION = "0.1.0";
+var SDK_VERSION = "0.1.1";
 
 // src/hawkly.ts
 var TICK_MS = 250;
